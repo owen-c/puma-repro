@@ -1,3 +1,3 @@
 source "https://rubygems.org"
 
-gem "puma", "~> 6.6"
+gem "puma", "~> 7.2"
